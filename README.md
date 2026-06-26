@@ -10,7 +10,7 @@
 
 ---
 
-# Project Overview
+## Project Overview
 
 The Autonomous Research AI Agent is an AI-powered research automation platform designed to perform end-to-end topic research by autonomously searching the internet, extracting information from multiple sources, analyzing collected content, and generating structured research reports.
 
@@ -20,7 +20,7 @@ Built using LangChain, LangGraph, OpenAI, FastAPI, Streamlit, and BeautifulSoup,
 
 ---
 
-# Business Problem
+## Business Problem
 
 Research and information gathering are often time-consuming processes requiring users to search multiple sources, analyze large volumes of content, compare findings, and manually compile reports.
 
@@ -47,7 +47,7 @@ Without automation, organizations spend considerable effort collecting and synth
 
 ---
 
-# Solution
+## Solution
 
 Developed an Autonomous Research AI Agent capable of independently performing research activities through a multi-stage agentic workflow.
 
@@ -66,7 +66,7 @@ Generated reports provide users with comprehensive overviews, market intelligenc
 
 ---
 
-# Solution Architecture
+## Solution Architecture
 
 ```text
 User Research Query
@@ -105,7 +105,7 @@ Structured Research Report
 
 ---
 
-# Data Science & AI Workflow
+## Data Science & AI Workflow
 
 ## 1. User Query Collection
 
@@ -197,7 +197,7 @@ Generated reports are displayed through the Streamlit interface and can be expor
 
 ---
 
-# Technical Implementation
+## Technical Implementation
 
 ## Step 1 – Create Virtual Environment
 
@@ -276,7 +276,7 @@ http://localhost:8501
 
 ---
 
-# Tech Stack
+## Tech Stack
 
 ## Programming Language
 
@@ -329,7 +329,7 @@ http://localhost:8501
 
 ---
 
-# AI Components
+## AI Components
 
 ## Research Agent
 
@@ -381,7 +381,7 @@ Responsible for:
 
 ---
 
-# Key Features
+## Key Features
 
 * Autonomous Topic Research
 * AI-Powered Information Gathering
@@ -398,7 +398,7 @@ Responsible for:
 
 ---
 
-# Results & Evaluation
+## Results & Evaluation
 
 ## Platform Performance
 
@@ -429,7 +429,7 @@ Responsible for:
 
 ---
 
-# Example Report Structure
+## Example Report Structure
 
 ## Executive Summary
 
@@ -473,7 +473,7 @@ Actionable insights derived from research findings.
 
 ---
 
-# Example Use Cases
+## Example Use Cases
 
 ## Market Research
 
@@ -515,7 +515,7 @@ Actionable insights derived from research findings.
 
 ---
 
-# Business Impact
+## Business Impact
 
 * Automated end-to-end research workflows.
 * Reduced time spent on manual information gathering.
@@ -526,7 +526,7 @@ Actionable insights derived from research findings.
 
 ---
 
-# Future Enhancements
+## Future Enhancements
 
 * Multi-Agent Research Architecture
 * Research Planner Agent
@@ -542,7 +542,7 @@ Actionable insights derived from research findings.
 
 ---
 
-# Skills Demonstrated
+## Skills Demonstrated
 
 ## Artificial Intelligence
 
@@ -594,6 +594,6 @@ Actionable insights derived from research findings.
 
 ---
 
-# Keywords
+## Keywords
 
 Autonomous AI Agent, Research Agent, LangChain, LangGraph, OpenAI, Generative AI, Agentic AI, Web Scraping, FastAPI, Streamlit, Research Automation, Market Intelligence, Competitive Analysis, Knowledge Discovery, LLM Applications, AI Research Assistant, Multi-Agent Systems, Artificial Intelligence, Business Intelligence, Autonomous Analytics
